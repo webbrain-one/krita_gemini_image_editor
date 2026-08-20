@@ -1,3 +1,5 @@
+
+
 # Krita Gemini Image Editor
 
 The **Krita Gemini Image Editor** is a Python plugin that integrates the power of Google's Gemini generative AI directly into your Krita workflow. It allows you to perform complex, prompt-based edits on your images and even generate short animations, all from a convenient tabbed interface within Krita.
@@ -90,7 +92,7 @@ Your plugin should be a zip file and have the following layout:
 ├── gemini_image_editor/
 │   ├── __init__.py
 │   └── gemini_image_editor.py
-└── README.md
+├── README.md
 └── LICENSE.md
 ```
 
